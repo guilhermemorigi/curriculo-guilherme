@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículo Interativo - Guilherme</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="saudacao">Olá, seja bem-vindo ao meu currículo!</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sobre">
+        <article>
+          <h2>Sobre mim</h2>
+          <img
+            src="media/foto.jpg"
+            alt="Foto de perfil de Guilherme"
+            class="foto-perfil"
+          />
+          <p>
+            Desenvolvedor em formação, com experiência em automação de testes
+            utilizando Cypress. Conhecimentos em JavaScript/TypeScript e boas
+            práticas de programação. Focado em qualidade de software, melhoria
+            contínua e evolução como programador.
+          </p>
+        </article>
+      </section>
+
+      <section id="habilidades">
+        <h2>Minhas Habilidades</h2>
+        <ul>
+          <li>JavaScript, TypeScript, HTML</li>
+          <li>Automação de testes: Cypress, linguagem de testes automatizados</li>
+          <li>Testes automatizados, qualidade de software, desenvolvimento web</li>
+        </ul>
+        <canvas id="grafico" width="300" height="150"
+          >Seu navegador não suporta canvas.</canvas
+        >
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato comigo:</p>
+        <form>
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" placeholder="Digite seu nome" />
+          <button type="button" id="btn">Enviar</button>
+        </form>
+        <p>Minhas redes:</p>
+        <a href="mailto:gmorigi01@gmail.com">E-mail</a> |
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/guilhermemorigi" target="_blank">GitHub</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 - Guilherme | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
